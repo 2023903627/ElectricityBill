@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/primary"
+    android:fitsSystemWindows="true">
+
+    <include layout="@layout/toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/background">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="20dp">
+
+            <ImageView
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:scaleType="centerCrop"
+                android:contentDescription="Student photo"
+                android:src="@drawable/my_photo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="Name: NOR AZILAH BINTI TURIN\nStudent ID: 2023903627\nCourse: ICT602 - MOBILE TECHNOLOGY AND DEVELOPMENT" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="This app estimates your monthly electricity bill.\n\nHow to use:\n1. Select the month.\n2. Enter units used (1 to 1000 kWh).\n3. Slide to set the rebate (0% to 5%).\n4. Press Calculate to see total charges and final cost.\n5. Press Save to keep the record.\n6. Open Saved bills and tap a record to view it.\n7. Use Edit to change it, then Calculate and Update.\n8. Use Delete to remove it.\n\nRates (sen/kWh):\n1-200: 21.8\n201-300: 33.4\n301-600: 51.6\n601-1000: 54.6" />
+
+            <TextView
+                android:id="@+id/tvUrl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:gravity="center"
+                android:layout_marginTop="12dp"
+                android:textColor="#1565C0"
+                android:text="https://github.com/2023903627/ElectricityBill" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Copyright © 2026 NOR AZILAH BINTI TURIN. All rights reserved." />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
